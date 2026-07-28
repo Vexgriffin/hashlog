@@ -1,0 +1,10 @@
+/target
+*.profraw
+.DS_Store
+
+# Cargo.lock IS committed: this crate ships a binary, and since Rust 1.84 the
+# guidance is to commit it for libraries too — it makes CI reproducible without
+# affecting downstream dependents.
+
+# proptest-regressions/ IS committed: those files record the seeds that made a
+# property fail. Ignoring them throws away the regression test you just earned.
